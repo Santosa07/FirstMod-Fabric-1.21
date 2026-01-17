@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "firstmod",
+	"version": "${version}",
+	"name": "FirstMod",
+	"description": "Kevin's First Mod!",
+	"authors": [
+		"Santosa07!"
+	],
+	"contact": {
+		"homepage": "https://attila.net",
+		"sources": "https://github.com/Santosa07/FirstMod-Fabric-1.21"
+	},
+	"license": "MIT",
+	"icon": "assets/firstmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.attila.firstmod.FirstMod"
+		],
+		"fabric-datagen": [
+			"net.attila.firstmod.FirstModDataGenerator"
+		],
+		"client": [
+			"net.attila.firstmod.FirstModClient"
+		]
+	},
+	"mixins": [
+		"firstmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
